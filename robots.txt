@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gobro-bikes.netlify.app/sitemap.xml
